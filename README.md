@@ -18,10 +18,8 @@ The form opens the visitor's default email app with a message addressed to `raib
 
 ## Publish on GitHub Pages
 
-1. Push this repository to the `main` branch of a public GitHub repository.
-2. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
-3. The included workflow deploys on each push to `main`.
+GitHub Pages is configured to publish the `main` branch from the repository root. Push changes to `main` and GitHub Pages will rebuild the website automatically.
 
-The default URL will be `https://bikal45.github.io/bikalrai-site/`. No domain purchase is required.
+The site URL is `https://bikal45.github.io/Bikal-rai-repo/`. No domain purchase is required.
 
 Update the name, bio, location, email address, social links, and photos in `index.html` and `assets/`.
